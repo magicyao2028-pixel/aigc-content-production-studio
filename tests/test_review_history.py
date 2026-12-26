@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 import unittest
 
 from aigc_content_studio.review_history import validate_review_history

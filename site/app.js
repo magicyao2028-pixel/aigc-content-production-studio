@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
 const workflowSteps = [
   ["Validate brief","Facts, constraints and formats"],
   ["Plan strategy","Objective, audience and message"],

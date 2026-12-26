@@ -1,7 +1,7 @@
 # AIGC Content Production Studio
 
 [![CI](https://github.com/magicyao2028-pixel/aigc-content-production-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/magicyao2028-pixel/aigc-content-production-studio/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
 
 > 中文介绍：这是一个面向中小企业内容团队的AIGC多模态生产流程原型。它把产品事实、受众、目标、品牌语气和合规限制整理成视频、生图、语音任务包、资产清单与人工审核闸门，并用离线合成审核记录演示事实漂移、主体不稳定、文字不可读、时长不符、权利风险和供应商拒绝六类失败。公开版本还能对已准备但未发送的请求做严格、零发送的幂等与并发波次预检；它不调用付费模型，不把合成记录冒充真实生成质量，也不包含任何公司隐私数据。
 
@@ -183,4 +183,4 @@ The tasks are provider-neutral. Template files may change wording and structure 
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+This project uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). It permits commercial use subject to the exclusions in Section 2, including Anthropic and its affiliates. Redistributors must preserve the required notices and exclusions. Third-party materials retain their own licenses.

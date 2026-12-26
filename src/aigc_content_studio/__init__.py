@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Controlled multimodal content-production planning workflow."""
 
 from ._version import __version__
